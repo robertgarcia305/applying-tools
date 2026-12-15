@@ -3,12 +3,11 @@
 
   <style>
     .resource-hub {
-      --rh-accent: #42d3c2;
       --rh-navy: #172b45;
       --rh-muted: #687586;
-      --rh-border: #e5eaf0;
+      --rh-accent: #42d3c2;
       font-family: Arial, sans-serif;
-      color: #172b45;
+      color: var(--rh-navy);
       max-width: 1100px;
       margin: 0 auto;
       padding: 40px 20px;
@@ -30,224 +29,165 @@
       line-height: 1.6;
     }
 
-    .rh-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
+    /* SIMPLE PORTFOLIO LIST */
 
-    .rh-card {
-      border: 1px solid var(--rh-border);
-      border-radius: 12px;
-      padding: 20px;
-      background: #fff;
-    }
-
-    .rh-card-top {
+    .rh-project-list {
       display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .rh-project {
+      display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-      margin-bottom: 12px;
+      gap: 16px;
+      padding: 13px 0;
+      min-height: 48px;
     }
 
-    .rh-card h3 {
-      font-size: 16px;
-      margin: 0 0 6px;
-    }
-
-    .rh-card p {
-      color: var(--rh-muted);
-      font-size: 13px;
-      line-height: 1.55;
-      margin: 0 0 15px;
-    }
-
-    .rh-tag {
-      background: #eafaf7;
-      color: #167d70;
-      border-radius: 30px;
-      padding: 5px 9px;
-      font-size: 10px;
-      font-weight: 700;
-      white-space: nowrap;
+    .rh-project-name {
+      font-size: 14px;
+      line-height: 1.5;
     }
 
     /* COPY BUTTON */
 
     .rh-copy-btn {
-      background: var(--rh-navy);
-      color: white;
+      background: #e5e5e5;
+      color: #222;
       border: none;
-      border-radius: 7px;
-      padding: 10px 16px;
-      font-size: 12px;
-      font-weight: 700;
+      border-radius: 8px;
+      padding: 9px 13px;
+      font-size: 13px;
+      font-weight: 500;
       cursor: pointer;
-      transition: background .2s;
+      white-space: nowrap;
+      transition: background .2s, color .2s;
     }
 
     .rh-copy-btn:hover {
-      background: #168f82;
+      background: var(--rh-navy);
+      color: white;
     }
 
     .rh-copy-btn.copied {
       background: #168f82;
+      color: white;
     }
 
     .rh-divider {
       border: 0;
-      border-top: 1px solid var(--rh-border);
-      margin: 42px 0;
+      border-top: 1px solid #e5eaf0;
+      margin: 35px 0;
     }
 
-    /* JOB SEARCH LINKS */
-
-    .rh-list {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-    }
-
-    .rh-resource {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      padding: 15px 16px;
-      border: 1px solid var(--rh-border);
-      border-radius: 9px;
-      text-decoration: none;
-      color: var(--rh-navy);
-      transition: background .2s, border-color .2s;
-    }
-
-    .rh-resource:hover {
-      border-color: var(--rh-accent);
-      background: #f7fdfc;
-    }
-
-    .rh-resource strong {
-      display: block;
-      font-size: 13px;
-      margin-bottom: 4px;
-    }
-
-    .rh-resource small {
-      color: var(--rh-muted);
-      font-size: 11px;
-    }
-
-    .rh-arrow {
-      font-size: 17px;
-      color: #168f82;
-    }
+    /* JOB SEARCH LIST */
 
     .rh-subheading {
       font-size: 16px;
-      margin: 25px 0 12px;
+      margin: 25px 0 10px;
     }
 
-    @media (max-width: 650px) {
-      .rh-grid,
-      .rh-list {
-        grid-template-columns: 1fr;
-      }
+    .rh-job-list {
+      display: flex;
+      flex-direction: column;
+    }
 
+    .rh-job-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 12px 0;
+      color: var(--rh-navy);
+      text-decoration: none;
+      font-size: 14px;
+      line-height: 1.5;
+      transition: color .2s;
+    }
+
+    .rh-job-link:hover {
+      color: #168f82;
+    }
+
+    .rh-job-arrow {
+      color: #168f82;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 600px) {
       .resource-hub {
         padding: 28px 14px;
+      }
+
+      .rh-project,
+      .rh-job-link {
+        gap: 10px;
+      }
+
+      .rh-project-name,
+      .rh-job-link {
+        font-size: 13px;
+      }
+
+      .rh-copy-btn {
+        padding: 8px 10px;
+        font-size: 12px;
       }
     }
   </style>
 
 
-  <!-- PORTFOLIO & PROJECTS -->
+  <!-- MY PORTFOLIO & PROJECTS -->
 
   <div class="rh-heading">
     <h2>My Portfolio & Projects</h2>
-    <p>My professional experience, specialized portfolios, and independent projects.</p>
+    <p>My professional portfolios and independent projects.</p>
   </div>
 
-  <div class="rh-grid">
+  <div class="rh-project-list">
 
-    <!-- WEBSITE MANAGEMENT -->
-
-    <article class="rh-card">
-      <div class="rh-card-top">
-        <h3>Website Management</h3>
-        <span class="rh-tag">Portfolio</span>
-      </div>
-
-      <p>
-        E-commerce website management, Shopify development,
-        merchandising, website operations, and digital experience.
-      </p>
-
+    <div class="rh-project">
+      <span class="rh-project-name">
+        Website Management - Portfolio website
+      </span>
       <button class="rh-copy-btn"
         onclick="copyPortfolioUrl('https://robertgarcia305.github.io/website-management.html', this)">
         Copy URL
       </button>
-    </article>
+    </div>
 
-
-    <!-- SEO -->
-
-    <article class="rh-card">
-      <div class="rh-card-top">
-        <h3>SEO</h3>
-        <span class="rh-tag">Portfolio</span>
-      </div>
-
-      <p>
-        Technical SEO, on-page optimization, keyword research,
-        site architecture, organic performance, and local SEO.
-      </p>
-
+    <div class="rh-project">
+      <span class="rh-project-name">
+        SEO - Portfolio website
+      </span>
       <button class="rh-copy-btn"
         onclick="copyPortfolioUrl('https://robertgarcia305.github.io/seo.html', this)">
         Copy URL
       </button>
-    </article>
+    </div>
 
-
-    <!-- CRO -->
-
-    <article class="rh-card">
-      <div class="rh-card-top">
-        <h3>CRO & Digital Experience</h3>
-        <span class="rh-tag">Portfolio</span>
-      </div>
-
-      <p>
-        Conversion optimization, UX research, behavioral analysis,
-        product page optimization, and customer journeys.
-      </p>
-
+    <div class="rh-project">
+      <span class="rh-project-name">
+        CRO & Digital Experience - Portfolio website
+      </span>
       <button class="rh-copy-btn"
         onclick="copyPortfolioUrl('https://robertgarcia305.github.io/cro.html', this)">
         Copy URL
       </button>
-    </article>
+    </div>
 
-
-    <!-- CASH TOOLS -->
-
-    <article class="rh-card">
-      <div class="rh-card-top">
-        <h3>Cash Tools</h3>
-        <span class="rh-tag">Independent Project</span>
-      </div>
-
-      <p>
-        My independently developed financial tools website,
-        featuring interactive calculators, content, and SEO-driven growth.
-      </p>
-
+    <div class="rh-project">
+      <span class="rh-project-name">
+        Cash Tools - Independent project
+      </span>
       <button class="rh-copy-btn"
         onclick="copyPortfolioUrl('https://www.cashtools.org/', this)">
         Copy URL
       </button>
-    </article>
+    </div>
 
   </div>
 
@@ -267,46 +207,34 @@
 
   <h3 class="rh-subheading">SEO & Specialized Job Boards</h3>
 
-  <div class="rh-list">
+  <div class="rh-job-list">
 
-    <a class="rh-resource"
+    <a class="rh-job-link"
       href="https://www.seojobs.com/jobs/?_remote_roles=remote"
       target="_blank" rel="noopener noreferrer">
-      <span>
-        <strong>SEOJobs.com</strong>
-        <small>Remote SEO opportunities</small>
-      </span>
-      <span class="rh-arrow">↗</span>
+      SEOJobs.com - Remote SEO opportunities
+      <span class="rh-job-arrow">↗</span>
     </a>
 
-    <a class="rh-resource"
+    <a class="rh-job-link"
       href="https://remoteok.com/remote-seo-jobs"
       target="_blank" rel="noopener noreferrer">
-      <span>
-        <strong>Remote OK</strong>
-        <small>Remote SEO jobs</small>
-      </span>
-      <span class="rh-arrow">↗</span>
+      Remote OK - Remote SEO jobs
+      <span class="rh-job-arrow">↗</span>
     </a>
 
-    <a class="rh-resource"
+    <a class="rh-job-link"
       href="https://remotive.com/remote-jobs?query=seo&location=USA"
       target="_blank" rel="noopener noreferrer">
-      <span>
-        <strong>Remotive</strong>
-        <small>SEO jobs in the USA</small>
-      </span>
-      <span class="rh-arrow">↗</span>
+      Remotive - SEO jobs in the USA
+      <span class="rh-job-arrow">↗</span>
     </a>
 
-    <a class="rh-resource"
+    <a class="rh-job-link"
       href="https://jobgether.com/search-offers?role=seo-manager"
       target="_blank" rel="noopener noreferrer">
-      <span>
-        <strong>Jobgether</strong>
-        <small>SEO Manager search</small>
-      </span>
-      <span class="rh-arrow">↗</span>
+      Jobgether - SEO Manager search
+      <span class="rh-job-arrow">↗</span>
     </a>
 
   </div>
@@ -316,36 +244,27 @@
 
   <h3 class="rh-subheading">Remote Job Platforms</h3>
 
-  <div class="rh-list">
+  <div class="rh-job-list">
 
-    <a class="rh-resource"
+    <a class="rh-job-link"
       href="https://weworkremotely.com/?categories%5B%5D=9"
       target="_blank" rel="noopener noreferrer">
-      <span>
-        <strong>We Work Remotely</strong>
-        <small>Remote job listings</small>
-      </span>
-      <span class="rh-arrow">↗</span>
+      We Work Remotely - Remote job listings
+      <span class="rh-job-arrow">↗</span>
     </a>
 
-    <a class="rh-resource"
+    <a class="rh-job-link"
       href="https://www.remoterocketship.com/"
       target="_blank" rel="noopener noreferrer">
-      <span>
-        <strong>Remote Rocketship</strong>
-        <small>Remote job discovery</small>
-      </span>
-      <span class="rh-arrow">↗</span>
+      Remote Rocketship - Remote job discovery
+      <span class="rh-job-arrow">↗</span>
     </a>
 
-    <a class="rh-resource"
+    <a class="rh-job-link"
       href="https://www.workingnomads.com/jobs"
       target="_blank" rel="noopener noreferrer">
-      <span>
-        <strong>Working Nomads</strong>
-        <small>Remote job listings</small>
-      </span>
-      <span class="rh-arrow">↗</span>
+      Working Nomads - Remote job listings
+      <span class="rh-job-arrow">↗</span>
     </a>
 
   </div>
@@ -355,26 +274,20 @@
 
   <h3 class="rh-subheading">Remote Work & Industry Research</h3>
 
-  <div class="rh-list">
+  <div class="rh-job-list">
 
-    <a class="rh-resource"
+    <a class="rh-job-link"
       href="https://remote.co/wizard/remote/benefits"
       target="_blank" rel="noopener noreferrer">
-      <span>
-        <strong>Remote.co</strong>
-        <small>Remote-work benefits resource</small>
-      </span>
-      <span class="rh-arrow">↗</span>
+      Remote.co - Remote-work benefits
+      <span class="rh-job-arrow">↗</span>
     </a>
 
-    <a class="rh-resource"
+    <a class="rh-job-link"
       href="https://clutch.co/seo-firms"
       target="_blank" rel="noopener noreferrer">
-      <span>
-        <strong>Clutch</strong>
-        <small>SEO agencies and potential employers</small>
-      </span>
-      <span class="rh-arrow">↗</span>
+      Clutch - SEO agencies and potential employers
+      <span class="rh-job-arrow">↗</span>
     </a>
 
   </div>
