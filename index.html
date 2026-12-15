@@ -13,6 +13,12 @@
       padding: 40px 20px;
     }
 
+    /* SECTION CONTAINERS */
+
+    .rh-section {
+      margin-bottom: 35px;
+    }
+
     .rh-heading {
       margin-bottom: 22px;
     }
@@ -29,7 +35,7 @@
       line-height: 1.6;
     }
 
-    /* SIMPLE PORTFOLIO LIST */
+    /* PORTFOLIO LIST */
 
     .rh-project-list {
       display: flex;
@@ -74,9 +80,12 @@
       color: white;
     }
 
+    /* DIVIDER */
+
     .rh-divider {
       border: 0;
       border-top: 1px solid #e5eaf0;
+      margin: 35px 0;
     }
 
     /* JOB SEARCH LIST */
@@ -115,6 +124,8 @@
       flex-shrink: 0;
     }
 
+    /* MOBILE */
+
     @media (max-width: 600px) {
       .resource-hub {
         padding: 28px 14px;
@@ -138,53 +149,61 @@
   </style>
 
 
-  <!-- MY PORTFOLIO & PROJECTS -->
+  <!-- MY PORTFOLIO & PROJECTS SECTION -->
 
-  <div class="rh-heading">
-    <h2>My Portfolio & Projects</h2>
-    <p>My professional portfolios and independent projects.</p>
-  </div>
+  <div class="rh-section" id="my-portfolio">
 
-  <div class="rh-project-list">
-
-    <div class="rh-project">
-      <button class="rh-copy-btn"
-        onclick="copyPortfolioUrl('https://robertgarcia305.github.io/website-management.html', this)">
-        Copy URL
-      </button>
-      <span class="rh-project-name">
-        Website Management - Portfolio website
-      </span>
+    <div class="rh-heading">
+      <h2>My Portfolio & Projects</h2>
+      <p>My professional portfolios and independent projects.</p>
     </div>
 
-    <div class="rh-project">
-       <button class="rh-copy-btn"
-        onclick="copyPortfolioUrl('https://robertgarcia305.github.io/seo.html', this)">
-        Copy URL
-      </button>
-      <span class="rh-project-name">
-        SEO - Portfolio website
-      </span>
-    </div>
+    <div class="rh-project-list">
 
-    <div class="rh-project">
-      <button class="rh-copy-btn"
-        onclick="copyPortfolioUrl('https://robertgarcia305.github.io/cro.html', this)">
-        Copy URL
-      </button>
-      <span class="rh-project-name">
-        CRO & Digital Experience - Portfolio website
-      </span>
-    </div>
+      <div class="rh-project">
+        <button class="rh-copy-btn"
+          onclick="copyPortfolioUrl('https://robertgarcia305.github.io/website-management.html', this)">
+          Copy URL
+        </button>
 
-    <div class="rh-project">
-     <button class="rh-copy-btn"
-        onclick="copyPortfolioUrl('https://www.cashtools.org/', this)">
-        Copy URL
-      </button>
-      <span class="rh-project-name">
-        Cash Tools - Independent project
-      </span>
+        <span class="rh-project-name">
+          Website Management - Portfolio website
+        </span>
+      </div>
+
+      <div class="rh-project">
+        <button class="rh-copy-btn"
+          onclick="copyPortfolioUrl('https://robertgarcia305.github.io/seo.html', this)">
+          Copy URL
+        </button>
+
+        <span class="rh-project-name">
+          SEO - Portfolio website
+        </span>
+      </div>
+
+      <div class="rh-project">
+        <button class="rh-copy-btn"
+          onclick="copyPortfolioUrl('https://robertgarcia305.github.io/cro.html', this)">
+          Copy URL
+        </button>
+
+        <span class="rh-project-name">
+          CRO & Digital Experience - Portfolio website
+        </span>
+      </div>
+
+      <div class="rh-project">
+        <button class="rh-copy-btn"
+          onclick="copyPortfolioUrl('https://www.cashtools.org/', this)">
+          Copy URL
+        </button>
+
+        <span class="rh-project-name">
+          Cash Tools - Independent project
+        </span>
+      </div>
+
     </div>
 
   </div>
@@ -193,95 +212,122 @@
   <hr class="rh-divider">
 
 
-  <!-- JOB SEARCH LINKS -->
+  <!-- JOB SEARCH LINKS SECTION -->
 
-  <div class="rh-heading">
-    <h2>Job Search Links</h2>
-    <p>Saved job boards, remote-work resources, and industry directories.</p>
-  </div>
+  <div class="rh-section" id="job-search-links">
 
-
-  <!-- SEO & SPECIALIZED JOB BOARDS -->
-
-  <div class="rh-job-list">
-
-    <a class="rh-job-link"
-      href="https://www.seojobs.com/jobs/?_remote_roles=remote"
-      target="_blank" rel="noopener noreferrer">
-      SEOJobs.com - Remote SEO opportunities
-      <span class="rh-job-arrow">↗</span>
-    </a>
-
-    <a class="rh-job-link"
-      href="https://remoteok.com/remote-seo-jobs"
-      target="_blank" rel="noopener noreferrer">
-      Remote OK - Remote SEO jobs
-      <span class="rh-job-arrow">↗</span>
-    </a>
-
-    <a class="rh-job-link"
-      href="https://remotive.com/remote-jobs?query=seo&location=USA"
-      target="_blank" rel="noopener noreferrer">
-      Remotive - SEO jobs in the USA
-      <span class="rh-job-arrow">↗</span>
-    </a>
-
-    <a class="rh-job-link"
-      href="https://jobgether.com/search-offers?role=seo-manager"
-      target="_blank" rel="noopener noreferrer">
-      Jobgether - SEO Manager search
-      <span class="rh-job-arrow">↗</span>
-    </a>
-
-  </div>
+    <div class="rh-heading">
+      <h2>Job Search Links</h2>
+      <p>Saved job boards, remote-work resources, and industry directories.</p>
+    </div>
 
 
-  <!-- REMOTE JOB PLATFORMS -->
+    <!-- SEO & SPECIALIZED JOB BOARDS -->
+
+    <div class="rh-job-category" id="seo-job-boards">
+
+      <h3 class="rh-subheading">
+        SEO & Specialized Job Boards
+      </h3>
+
+      <div class="rh-job-list">
+
+        <a class="rh-job-link"
+          href="https://www.seojobs.com/jobs/?_remote_roles=remote"
+          target="_blank" rel="noopener noreferrer">
+          SEOJobs.com - Remote SEO opportunities
+          <span class="rh-job-arrow">↗</span>
+        </a>
+
+        <a class="rh-job-link"
+          href="https://remoteok.com/remote-seo-jobs"
+          target="_blank" rel="noopener noreferrer">
+          Remote OK - Remote SEO jobs
+          <span class="rh-job-arrow">↗</span>
+        </a>
+
+        <a class="rh-job-link"
+          href="https://remotive.com/remote-jobs?query=seo&location=USA"
+          target="_blank" rel="noopener noreferrer">
+          Remotive - SEO jobs in the USA
+          <span class="rh-job-arrow">↗</span>
+        </a>
+
+        <a class="rh-job-link"
+          href="https://jobgether.com/search-offers?role=seo-manager"
+          target="_blank" rel="noopener noreferrer">
+          Jobgether - SEO Manager search
+          <span class="rh-job-arrow">↗</span>
+        </a>
+
+      </div>
+
+    </div>
 
 
-  <div class="rh-job-list">
+    <!-- REMOTE JOB PLATFORMS -->
 
-    <a class="rh-job-link"
-      href="https://weworkremotely.com/?categories%5B%5D=9"
-      target="_blank" rel="noopener noreferrer">
-      We Work Remotely - Remote job listings
-      <span class="rh-job-arrow">↗</span>
-    </a>
+    <div class="rh-job-category" id="remote-job-platforms">
 
-    <a class="rh-job-link"
-      href="https://www.remoterocketship.com/"
-      target="_blank" rel="noopener noreferrer">
-      Remote Rocketship - Remote job discovery
-      <span class="rh-job-arrow">↗</span>
-    </a>
+      <h3 class="rh-subheading">
+        Remote Job Platforms
+      </h3>
 
-    <a class="rh-job-link"
-      href="https://www.workingnomads.com/jobs"
-      target="_blank" rel="noopener noreferrer">
-      Working Nomads - Remote job listings
-      <span class="rh-job-arrow">↗</span>
-    </a>
+      <div class="rh-job-list">
 
-  </div>
+        <a class="rh-job-link"
+          href="https://weworkremotely.com/?categories%5B%5D=9"
+          target="_blank" rel="noopener noreferrer">
+          We Work Remotely - Remote job listings
+          <span class="rh-job-arrow">↗</span>
+        </a>
+
+        <a class="rh-job-link"
+          href="https://www.remoterocketship.com/"
+          target="_blank" rel="noopener noreferrer">
+          Remote Rocketship - Remote job discovery
+          <span class="rh-job-arrow">↗</span>
+        </a>
+
+        <a class="rh-job-link"
+          href="https://www.workingnomads.com/jobs"
+          target="_blank" rel="noopener noreferrer">
+          Working Nomads - Remote job listings
+          <span class="rh-job-arrow">↗</span>
+        </a>
+
+      </div>
+
+    </div>
 
 
-  <!-- REMOTE WORK & INDUSTRY RESEARCH -->
+    <!-- REMOTE WORK & INDUSTRY RESEARCH -->
 
-  <div class="rh-job-list">
+    <div class="rh-job-category" id="industry-research">
 
-    <a class="rh-job-link"
-      href="https://remote.co/wizard/remote/benefits"
-      target="_blank" rel="noopener noreferrer">
-      Remote.co - Remote-work benefits
-      <span class="rh-job-arrow">↗</span>
-    </a>
+      <h3 class="rh-subheading">
+        Remote Work & Industry Research
+      </h3>
 
-    <a class="rh-job-link"
-      href="https://clutch.co/seo-firms"
-      target="_blank" rel="noopener noreferrer">
-      Clutch - SEO agencies and potential employers
-      <span class="rh-job-arrow">↗</span>
-    </a>
+      <div class="rh-job-list">
+
+        <a class="rh-job-link"
+          href="https://remote.co/wizard/remote/benefits"
+          target="_blank" rel="noopener noreferrer">
+          Remote.co - Remote-work benefits
+          <span class="rh-job-arrow">↗</span>
+        </a>
+
+        <a class="rh-job-link"
+          href="https://clutch.co/seo-firms"
+          target="_blank" rel="noopener noreferrer">
+          Clutch - SEO agencies and potential employers
+          <span class="rh-job-arrow">↗</span>
+        </a>
+
+      </div>
+
+    </div>
 
   </div>
 
@@ -292,7 +338,9 @@
 
 <script>
   async function copyPortfolioUrl(url, button) {
+
     try {
+
       await navigator.clipboard.writeText(url);
 
       const originalText = button.textContent;
@@ -306,7 +354,10 @@
       }, 1800);
 
     } catch (error) {
+
       window.prompt("Copy this URL:", url);
+
     }
+
   }
 </script>
