@@ -70,6 +70,10 @@
       color: #7656c9;
     }
 
+    .rh-number-03 {
+      color: #d18b35;
+    }
+
     /* PORTFOLIO LIST */
 
     .rh-project-list {
@@ -326,35 +330,174 @@
 
   </div>
 
+
+  <!-- 03 RESUME TAILORING PROMPT -->
+
+  <div class="rh-section" id="resume-prompt">
+
+    <div class="rh-heading">
+      <h2>
+        <span class="rh-number rh-number-03">03</span>
+        Resume Tailoring Prompt
+      </h2>
+
+      <p>Copy the master prompt to create an ATS-friendly resume tailored to a specific job description.</p>
+    </div>
+
+    <div class="rh-project-list">
+
+      <div class="rh-project">
+        <button class="rh-copy-btn"
+          onclick="copyPortfolioUrl(resumeTailoringPrompt, this)">
+          Copy Prompt
+        </button>
+
+        <span class="rh-project-name">
+          Professional Resume Writer & ATS Optimization Prompt
+        </span>
+      </div>
+
+    </div>
+
+  </div>
+
 </section>
 
 
-<!-- COPY URL FUNCTION -->
+<!-- COPY PROMPT AND URL FUNCTIONS -->
 
 <script>
-  async function copyPortfolioUrl(url, button) {
 
-    try {
+const resumeTailoringPrompt = `Act as a senior professional resume writer, ATS optimization specialist, and technical recruiter.
+Your task is to create a highly tailored, ATS-friendly resume for the specific job description I provide, using only the information supported by my original resume.
 
-      await navigator.clipboard.writeText(url);
+I will provide:
+1. The complete job description.
+2. My master resume, containing my actual professional experience, skills, achievements, projects, and education.
 
-      const originalText = button.textContent;
+1. Analyze the job description
 
-      button.textContent = "Copied!";
-      button.classList.add("copied");
+Before writing the resume:
+• Identify the position's primary responsibilities and required qualifications.
+• Extract the most important technical skills, tools, platforms, industry terminology, and keywords.
+• Identify the employer's expectations and the problems they want this person to solve.
+• Distinguish required qualifications from preferred qualifications.
+• Determine which parts of my experience are most relevant to this particular position.
 
-      setTimeout(() => {
-        button.textContent = originalText;
-        button.classList.remove("copied");
-      }, 1800);
+2. Tailor my professional experience
 
-    } catch (error) {
+Rewrite and prioritize my professional experience to align with the position.
+• Emphasize relevant responsibilities, achievements, technical skills, and measurable results.
+• Use terminology from the job description naturally when it accurately describes my experience.
+• Prioritize the experience most relevant to the position.
+• Rewrite bullet points to communicate impact, ownership, technical ability, and business value.
+• Use strong action verbs and concise, professional language.
+• Preserve accurate company names, job titles, employment dates, metrics, and accomplishments.
+• Remove or shorten less relevant information when necessary to improve relevance and readability.
 
-      window.prompt("Copy this URL:", url);
+3. Strict accuracy requirements — DO NOT VIOLATE
 
-    }
+This is extremely important:
+• NEVER invent experience, responsibilities, skills, tools, certifications, qualifications, achievements, or metrics.
+• NEVER claim that I have used a platform or technology unless my master resume supports that claim.
+• NEVER turn theoretical knowledge, AI-assisted development, or personal experimentation into professional experience.
+• NEVER claim that I managed clients, teams, budgets, campaigns, or projects unless explicitly supported by my resume.
+• Do not exaggerate my proficiency in programming languages, software, or technical platforms.
+• Do not fabricate experience with AI search, GEO, AIO, LLM optimization, or any other emerging technology.
+• If the job requires something I have not demonstrated, do not add it to my resume.
+• You may reorganize, rewrite, condense, and improve the presentation of my existing experience, but its meaning must remain truthful.
+
+4. ATS optimization and formatting
+
+Create a professional resume optimized for applicant tracking systems (ATS).
+
+Formatting requirements:
+• Simple, clean, professional layout.
+• Single-column structure.
+• No tables, multiple columns, graphics, icons, photographs, or skill-rating bars.
+• Standard section headings.
+• Standard fonts such as Arial, Calibri, or Aptos.
+• Consistent dates and formatting.
+• Use standard bullet points.
+• Include relevant keywords naturally without keyword stuffing.
+• Avoid headers, footers, and decorative elements that could interfere with ATS parsing.
+• Target approximately two pages, unless the experience genuinely requires more or less.
+
+Use these sections when applicable:
+1. Name and Contact Information
+2. Professional Title
+3. Professional Summary
+4. Professional Experience
+5. Independent Projects (when relevant)
+6. Technical Skills
+7. Education
+8. Professional Development
+9. Languages
+
+5. Professional summary
+
+Write a concise, tailored professional summary of approximately 2–3 sentences.
+
+It should:
+• Reflect my actual years of experience.
+• Highlight the most relevant qualifications for the position.
+• Incorporate important job-description terminology naturally.
+• Communicate the value I can bring to the employer.
+• Avoid generic claims, exaggerated language, and unsupported qualifications.
+
+6. Final quality control
+
+Before delivering the resume:
+• Compare it against the job description.
+• Verify every statement against my master resume.
+• Check that all dates, metrics, company names, and job titles are accurate.
+• Remove unsupported keywords and claims.
+• Check spelling, grammar, consistency, and readability.
+• Ensure the resume is ATS-friendly and easy for a recruiter to scan.
+
+7. Deliverables
+
+Provide:
+A. The completed, tailored resume in an editable Word document (.docx).
+B. A PDF version ready for job applications.
+C. A brief explanation covering:
+• The most important job-description requirements addressed.
+• Which of my experiences were emphasized.
+• Any important qualifications the job requires that my resume does not currently demonstrate.
+• Any potential gaps I should be aware of before applying.
+D. Recommended filename using this format:
+Roberto_Garcia_[Job_Title]_Resume.pdf
+
+FINAL INSTRUCTION
+
+The objective is not to make me appear qualified for everything. The objective is to present my actual experience in the strongest, clearest, most relevant way possible for this particular employer.
+
+Accuracy and credibility always take priority over keyword matching.`;
+
+async function copyPortfolioUrl(url, button) {
+
+  try {
+
+    await navigator.clipboard.writeText(url);
+
+    const originalText = button.textContent;
+
+    button.textContent = "Copied!";
+    button.classList.add("copied");
+
+    setTimeout(() => {
+      button.textContent = originalText;
+      button.classList.remove("copied");
+    }, 1800);
+
+  } catch (error) {
+
+    window.prompt("Copy this text:", url);
 
   }
+
+}
+
 </script>
 
 </body>
