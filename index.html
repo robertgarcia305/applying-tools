@@ -42,6 +42,9 @@
     .rh-heading h2 {
       font-size: 18px;
       margin: 0 0 7px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
     }
 
     .rh-heading p {
@@ -49,6 +52,22 @@
       font-size: 14px;
       margin: 0;
       line-height: 1.6;
+    }
+
+    /* NUMBERED HEADINGS */
+
+    .rh-number {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .rh-number-01 {
+      color: #168f82;
+    }
+
+    .rh-number-02 {
+      color: #7656c9;
     }
 
     /* PORTFOLIO LIST */
@@ -98,32 +117,28 @@
 
     /* JOB SEARCH LIST */
 
-    .rh-subheading {
-      font-size: 16px;
-      margin: 25px 0 10px;
-    }
-
     .rh-job-list {
       display: flex;
       flex-direction: column;
     }
+
     .rh-job-list a {
-     text-decoration: underline; 
+      text-decoration: underline;
     }
 
     .rh-job-link {
       display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-    padding: 12px 20px;
-    color: var(--rh-navy);
-    text-decoration: none;
-    font-size: 14px;
-    line-height: 1.5;
-    transition: color .2s;
-    width: fit-content;
-    background-color: #e7e7e7;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 12px 20px;
+      color: var(--rh-navy);
+      text-decoration: none;
+      font-size: 14px;
+      line-height: 1.5;
+      transition: color .2s;
+      width: fit-content;
+      background-color: #e7e7e7;
     }
 
     .rh-job-link:hover {
@@ -162,12 +177,16 @@
   </style>
 
 
-  <!-- MY PORTFOLIO & PROJECTS -->
+  <!-- 01 MY PORTFOLIO & PROJECTS -->
 
   <div class="rh-section" id="my-portfolio">
 
     <div class="rh-heading">
-      <h2>My Portfolio & Projects</h2>
+      <h2>
+        <span class="rh-number rh-number-01">01</span>
+        My Portfolio & Projects
+      </h2>
+
       <p>My professional portfolios and independent projects.</p>
     </div>
 
@@ -222,120 +241,83 @@
   </div>
 
 
-  <!-- JOB SEARCH LINKS -->
+  <!-- 02 JOB SEARCH LINKS -->
 
   <div class="rh-section" id="job-search-links">
 
     <div class="rh-heading">
-      <h2>Job Search Links</h2>
+      <h2>
+        <span class="rh-number rh-number-02">02</span>
+        Job Search Links
+      </h2>
+
       <p>Saved job boards, remote-work resources, and industry directories.</p>
     </div>
 
+    <div class="rh-job-list">
 
-    <!-- SEO & SPECIALIZED JOB BOARDS -->
+      <a class="rh-job-link"
+        href="https://www.seojobs.com/jobs/?_remote_roles=remote"
+        target="_blank" rel="noopener noreferrer">
+        SEOJobs.com - Remote SEO opportunities
+        <span class="rh-job-arrow">↗</span>
+      </a>
 
-    <div class="rh-job-category" id="seo-job-boards">
+      <a class="rh-job-link"
+        href="https://remoteok.com/remote-seo-jobs"
+        target="_blank" rel="noopener noreferrer">
+        Remote OK - Remote SEO jobs
+        <span class="rh-job-arrow">↗</span>
+      </a>
 
-      <h3 class="rh-subheading">
-        SEO & Specialized Job Boards
-      </h3>
+      <a class="rh-job-link"
+        href="https://remotive.com/remote-jobs?query=seo&location=USA"
+        target="_blank" rel="noopener noreferrer">
+        Remotive - SEO jobs in the USA
+        <span class="rh-job-arrow">↗</span>
+      </a>
 
-      <div class="rh-job-list">
+      <a class="rh-job-link"
+        href="https://jobgether.com/search-offers?role=seo-manager"
+        target="_blank" rel="noopener noreferrer">
+        Jobgether - SEO Manager search
+        <span class="rh-job-arrow">↗</span>
+      </a>
 
-        <a class="rh-job-link"
-          href="https://www.seojobs.com/jobs/?_remote_roles=remote"
-          target="_blank" rel="noopener noreferrer">
-          SEOJobs.com - Remote SEO opportunities
-          <span class="rh-job-arrow">↗</span>
-        </a>
+      <a class="rh-job-link"
+        href="https://weworkremotely.com/?categories%5B%5D=9"
+        target="_blank" rel="noopener noreferrer">
+        We Work Remotely - Remote job listings
+        <span class="rh-job-arrow">↗</span>
+      </a>
 
-        <a class="rh-job-link"
-          href="https://remoteok.com/remote-seo-jobs"
-          target="_blank" rel="noopener noreferrer">
-          Remote OK - Remote SEO jobs
-          <span class="rh-job-arrow">↗</span>
-        </a>
+      <a class="rh-job-link"
+        href="https://www.remoterocketship.com/"
+        target="_blank" rel="noopener noreferrer">
+        Remote Rocketship - Remote job discovery
+        <span class="rh-job-arrow">↗</span>
+      </a>
 
-        <a class="rh-job-link"
-          href="https://remotive.com/remote-jobs?query=seo&location=USA"
-          target="_blank" rel="noopener noreferrer">
-          Remotive - SEO jobs in the USA
-          <span class="rh-job-arrow">↗</span>
-        </a>
+      <a class="rh-job-link"
+        href="https://www.workingnomads.com/jobs"
+        target="_blank" rel="noopener noreferrer">
+        Working Nomads - Remote job listings
+        <span class="rh-job-arrow">↗</span>
+      </a>
 
-        <a class="rh-job-link"
-          href="https://jobgether.com/search-offers?role=seo-manager"
-          target="_blank" rel="noopener noreferrer">
-          Jobgether - SEO Manager search
-          <span class="rh-job-arrow">↗</span>
-        </a>
+      <a class="rh-job-link"
+        href="https://remote.co/wizard/remote/benefits"
+        target="_blank" rel="noopener noreferrer">
+        Remote.co - Remote-work benefits
+        <span class="rh-job-arrow">↗</span>
+      </a>
 
-      </div>
-
-    </div>
-
-
-    <!-- REMOTE JOB PLATFORMS -->
-
-    <div class="rh-job-category" id="remote-job-platforms">
-
-      <h3 class="rh-subheading">
-        Remote Job Platforms
-      </h3>
-
-      <div class="rh-job-list">
-
-        <a class="rh-job-link"
-          href="https://weworkremotely.com/?categories%5B%5D=9"
-          target="_blank" rel="noopener noreferrer">
-          We Work Remotely - Remote job listings
-          <span class="rh-job-arrow">↗</span>
-        </a>
-
-        <a class="rh-job-link"
-          href="https://www.remoterocketship.com/"
-          target="_blank" rel="noopener noreferrer">
-          Remote Rocketship - Remote job discovery
-          <span class="rh-job-arrow">↗</span>
-        </a>
-
-        <a class="rh-job-link"
-          href="https://www.workingnomads.com/jobs"
-          target="_blank" rel="noopener noreferrer">
-          Working Nomads - Remote job listings
-          <span class="rh-job-arrow">↗</span>
-        </a>
-
-      </div>
-
-    </div>
-
-
-    <!-- REMOTE WORK & INDUSTRY RESEARCH -->
-
-    <div class="rh-job-category" id="industry-research">
-
-      <h3 class="rh-subheading">
-        Remote Work & Industry Research
-      </h3>
-
-      <div class="rh-job-list">
-
-        <a class="rh-job-link"
-          href="https://remote.co/wizard/remote/benefits"
-          target="_blank" rel="noopener noreferrer">
-          Remote.co - Remote-work benefits
-          <span class="rh-job-arrow">↗</span>
-        </a>
-
-        <a class="rh-job-link"
-          href="https://clutch.co/seo-firms"
-          target="_blank" rel="noopener noreferrer">
-          Clutch - SEO agencies and potential employers
-          <span class="rh-job-arrow">↗</span>
-        </a>
-
-      </div>
+      <a class="rh-job-link"
+        href="https://clutch.co/seo-firms"
+        target="_blank" rel="noopener noreferrer">
+        Clutch - SEO agencies and potential employers
+        <span class="rh-job-arrow">↗</span>
+      </a>
 
     </div>
 
